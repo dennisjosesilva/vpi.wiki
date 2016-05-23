@@ -16,4 +16,16 @@ O Modulo binary_morphology possuí funções de morfologia matématica para imag
     * **calculate_connected_components_area(f, conectivity=None)**: Calcula a área dos componentes conexos da imagem binária "f" utilizando a conexidade "conectivity". Quando a conectivity é None os componentes conexos são 4-conexos (conectivity = np.array([[0,1,0],[1,1,1],[0,1,0]])).
     * **neighbourhood_lut(s, offset)**: Função que calcula os vizinhos de todos os pixels de uma imagem com shape "s" por meio do "offset" (deslocamento em relação ao pixel, por exemplo, para 4-conexos offset consiste do vetor: [(-1,0), (0,-1), (1,0), (0,1)] e retorna uma lista onde cada linha representa um pixel e cada coluna a coordenada de um vizinho  de do pixel representado pela linha.
 
+* Operadores Morfologicos: Note que as imagens resultates possuí o mesmo shape da imagem de entrada de maior shape, fazendo um corte na imagem o preenchendo a imagem com valores Falses.
+   * **dilation(f, b, iterations=1)**: dilata imagem binária "f" pelo elemento estruturante "b" por "iterations" vezes.
+   * **erosion(f, b, iterations=1)**: erode imagem binária "f" pelo elemento estruturante "b" por "iterations" vezes.
+   * **opening(f, b)**: abertura da imagem binária "f" pelo elemento estruturante "b".
+   * **closing(f, b)**: fechamento da imagem binária "f" pelo elemento estruturante "b".
+   * **fill_holes(f, b)**: preechimento de buraco da imagem binária "f" pelo elemento estruturante "b".
+   * **opening_top_hat(f, b)**: abertura top hat da imagem "f" pelo elemento estruturante "b".
+   * **morphological_external_boundary(f, b=create_structure_element_cross())**: Calcula borda externa morfológica utilizando conectividade "b".
+   * **morphological_internal_boundary(f, b=create_structure_element_cross())**: calcula borda interna morfológica utilizando conectivadade "b".
+   * **morphological_gradient(f, b=create_structure_element_cross())**: calcula gradiente morfológica utilizando conectividade "b".
+   * **area_openning(f, thres_area, conectivity=None)**: calcula abertura por área da imagem "f", pelo valor de limiar thres_area e conectividade "conectivity". Se conectivity for None, então é utilizado 4-conectividade (elemento estruturante cruz).
+   * **inf_reconstruction(markers, f, bc=create_structure_element_cross())**: calcula inf-reconstrução dos marcadores "markers" da imagem "f" utilizando o elemento estruturante "bc".
 
