@@ -6,7 +6,7 @@ VPI é um conjunto de modulos de Python desenvolvido como apoio as atividades pr
 
 O modulo io fornece funcionalidades de exibir e ler imagens.
 
-*Leitura de imagens
+* Leitura de imagens
     * **read_image(filename)**: lê imagem apartir do arquivo "filename"
     * **read_gray_image(filename)**: lê imagem apartir do arquivo "filename" e a converte para níveis de cinza
     * **read_binary_image(filename, thres = lambda g: g > 127)**: lê imagem apartir do arquivo "filename" e a converte para imagem binaria usanda a função de limiar thres
