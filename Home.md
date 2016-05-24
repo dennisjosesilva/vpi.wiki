@@ -2,6 +2,18 @@
 
 VPI é um conjunto de modulos de Python desenvolvido como apoio as atividades práticas da disciplina MAC0471/MAC5768 - Visão e Processamento de Imagens (https://uspdigital.usp.br/janus/componente/catalogoDisciplinasInicial.jsf?action=3&sgldis=MAC5768). A VPI utiliza as bibliotecas Numpy (http://www.numpy.org/), Scipy (https://www.scipy.org/) e Pillow (https://pypi.python.org/pypi/Pillow) para fornecer as funcionalidades básicas de processamento de imagens. Varias funcionalidades da biblioteca VPI foram baseadas na implementação das funcionalidades do curso adessowiki (http://adessowiki.fee.unicamp.br/).
 
+## Modulo io
+
+O modulo io fornece funcionalidades de exibir e ler imagens.
+
+*Leitura de imagens
+    * **read_image(filename)**: lê imagem apartir do arquivo "filename"
+    * **read_gray_image(filename)**: lê imagem apartir do arquivo "filename" e a converte para níveis de cinza
+    * **read_binary_image(filename, thres = lambda g: g > 127)**: lê imagem apartir do arquivo "filename" e a converte para imagem binaria usanda a função de limiar thres
+    * **pil2array(pil)**: converte imagem da biblioteca PIL para o ndarray do numpy.
+    * **display_image(ima. width=None, height=None)**: exibe imagem no ipython notebook
+    * **display_binary_image(ima, width=None, height=None)**: exibe binária imagem no ipython notebook 
+
 ## Modulo binary_morphology
 
 O Modulo binary_morphology possuí funções de morfologia matématica para imagens binárias, geramente os parâmetros que representam imagens (sempre binária) são chamados "f", e o elemento estruturante "b", o modulo binary_morphology consiste das seguites biblioteca.
