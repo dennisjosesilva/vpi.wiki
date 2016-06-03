@@ -32,8 +32,8 @@ O Modulo binary_morphology possuí funções de morfologia matématica para imag
     * **neighbourhood_lut(s, offset)**: Função que calcula os vizinhos de todos os pixels de uma imagem com shape "s" por meio do "offset" (deslocamento em relação ao pixel, por exemplo, para 4-conexos offset consiste do vetor: [(-1,0), (0,-1), (1,0), (0,1)] e retorna uma lista onde cada linha representa um pixel e cada coluna a coordenada de um vizinho do pixel representado pela linha.
 
 * Operadores Morfologicos: Note que as imagens resultates possuí o mesmo shape da imagem de entrada de maior shape, fazendo um corte na imagem o preenchendo a imagem com valores Falses.
-   * **dilation(f, b, iterations=1)**: dilata imagem binária "f" pelo elemento estruturante "b" por "iterations" vezes.
-   * **erosion(f, b, iterations=1)**: erode imagem binária "f" pelo elemento estruturante "b" por "iterations" vezes.
+   * **dilation(f, b=create_structure_element_cross(), iterations=1)**: dilata imagem binária "f" pelo elemento estruturante "b" por "iterations" vezes.
+   * **erosion(f, b=create_structure_element_cross(), iterations=1)**: erode imagem binária "f" pelo elemento estruturante "b" por "iterations" vezes.
    * **opening(f, b=create_structure_element_cross())**: abertura da imagem binária "f" pelo elemento estruturante "b".
    * **closing(f, b=create_structure_element_cross())**: fechamento da imagem binária "f" pelo elemento estruturante "b".
    * **fill_holes(f, b=create_structure_element_cross())**: preechimento de buraco da imagem binária "f" pelo elemento estruturante "b".
