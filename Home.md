@@ -24,7 +24,7 @@ O Modulo binary_morphology possuí funções de morfologia matématica para imag
 * Criação de elementos estruturante:
     * **create_structure_element_disk(r=3)**: Função que cria um elemento estruturante em formato de disco com raio "r" (com uma    aproximação discreta do disco euclidiano).
     * **create_structure_element_cross(r=1)**: Função que cria um elemento estruturante em formato de cruz com tamanho "r" (cruz dilatado por uma cruz "r" vezes).
-    * **create_structure_element_box(r=1)**: Função que cria um elemento estruturante em formato de caixa (quadrado) de lado 2.
+    * **create_structure_element_box(r=1)**: Função que cria um elemento estruturante em formato de caixa (quadrado) de lado "r".
 
 * Funções úteis na criação de operadores morfologia
     * **sub_with_saturation(f1, f2)**: subtração de imagens binárias com saturação (mantém resultado entre 1 e 0).
