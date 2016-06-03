@@ -51,4 +51,4 @@ O Modulo grayscale_morphology possuí funções de morfologia matématica para i
 
 * Operadores Morfologicos: Note que as imagens resultates possuí o mesmo shape da imagem de entrada de maior shape.
 
-* **dilation(f,b, iterations=1): dilata imagem em níveis de cinza "f" pelo elemento estruturante "b" por "iterations" vezes.
+* **dilation(f,b, iterations=1)**: dilata imagem em níveis de cinza "f" pelo elemento estruturante "b" por "iterations" vezes.
