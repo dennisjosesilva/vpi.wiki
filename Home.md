@@ -43,3 +43,12 @@ O Modulo binary_morphology possuí funções de morfologia matématica para imag
    * **morphological_gradient(f, b=create_structure_element_cross())**: calcula gradiente morfológica utilizando conectividade "b".
    * **area_openning(f, thres_area, conectivity=None)**: calcula abertura por área da imagem "f", pelo valor de limiar thres_area e conectividade "conectivity". Se conectivity for None, então é utilizado 4-conectividade (elemento estruturante cruz).
    * **inf_reconstruction(markers, f, bc=create_structure_element_cross())**: calcula inf-reconstrução dos marcadores "markers" da imagem "f" utilizando o elemento estruturante "bc".
+
+
+## Modulo grayscale_morphology
+
+O Modulo grayscale_morphology possuí funções de morfologia matématica para imagens em níveis de cinza, geramente os parâmetros que representam imagens (sempre em níves de cima) são chamados "f", e o elemento estruturante "b", o modulo grayscale_morphology consiste das seguites biblioteca.
+
+* Operadores Morfologicos: Note que as imagens resultates possuí o mesmo shape da imagem de entrada de maior shape.
+
+* **dilation(f,b, iterations=1): dilata imagem em níveis de cinza "f" pelo elemento estruturante "b" por "iterations" vezes.
