@@ -51,4 +51,13 @@ O Modulo grayscale_morphology possuí funções de morfologia matématica para i
 
 * Operadores Morfologicos: Note que as imagens resultates possuí o mesmo shape da imagem de entrada de maior shape.
 
-* **dilation(f,b, iterations=1)**: dilata imagem em níveis de cinza "f" pelo elemento estruturante "b" por "iterations" vezes.
+* **dilation(f,b=create_structure_element_cross(), iterations=1)**: dilata imagem em níveis de cinza "f" pelo elemento estruturante "b" por "iterations" vezes.
+* **erosion(f,b=create_structure_element_cross(), iterations=1)**: Erode imagem em níveis de cinza "f" pelo elemento estruturante "b" por "iterations" vezes.
+* **opening(f, b=create_structure_element_cross())**: Abertura da imagem em nível de cinza "f" pelo elemento estruturante "b". 
+* **closing(f, b=create_structure_element_cross())**: Fechamento da imagem em nível de cinza "f" pelo elemento estruturante "b".
+* **opening_top_hat(f, b=create_structure_element_cross())**: Abertura top hat da imagem "f" pelo elemento estruturante "b".
+* **closing_top_hat(f, b=create_structure_element_cross())**: Fechamento top hat da imagem "f" pelo elemento estruturante "b".
+* **morphological_external_boundary(f, b=create_structure_element_cross())**: Calcula a borda externa morfólogica utilizando a conectividade "b".
+* **morphological_internal_boundary(f, b=create_structure_element_cross())**: Calcula a borda interna morfológica utilizando a conectividade "b".
+* **morphological_gradient(f, b=create_structure_element_cross())**: Calcula gradiente morfológico utilizando conectividade "b".
+* **inf_reconstruction(markers, f, bc=create_structure_element_cross())**: Calcula inf-reconstrução dos marcadores "markers" da imagem "f" utilizando o elemento estruturante "bc"  
