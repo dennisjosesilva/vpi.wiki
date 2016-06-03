@@ -12,7 +12,7 @@ O modulo io fornece funcionalidades de exibir e ler imagens.
     * **read_binary_image(filename, thres = lambda g: g > 127)**: lê imagem apartir do arquivo "filename" e a converte para imagem binaria usanda a função de limiar thres
     * **pil2array(pil)**: converte imagem da biblioteca PIL para o ndarray do numpy.
 * Exibição de imagens
-    * **display_image(ima. width=None, height=None)**: exibe imagem no ipython notebook
+    * **display_image(ima, width=None, height=None)**: exibe imagem no ipython notebook
     * **display_binary_image(ima, width=None, height=None)**: exibe binária imagem no ipython notebook 
 * Armazenamento de imagem
     * **save_binary_image(filename, ima)**: Recebe um ndarray binário do numpy e salva um arquivo de imagem indicado por filename.
