@@ -41,7 +41,7 @@ O Modulo binary_morphology possuí funções de morfologia matématica para imag
    * **morphological_external_boundary(f, b=create_structure_element_cross())**: Calcula borda externa morfológica utilizando conectividade "b".
    * **morphological_internal_boundary(f, b=create_structure_element_cross())**: calcula borda interna morfológica utilizando conectivadade "b".
    * **morphological_gradient(f, b=create_structure_element_cross())**: calcula gradiente morfológica utilizando conectividade "b".
-   * **area_openning(f, thres_area, conectivity=None)**: calcula abertura por área da imagem "f", pelo valor de limiar thres_area e conectividade "conectivity". Se conectivity for None, então é utilizado 4-conectividade (elemento estruturante cruz).
+   * **area_opening(f, thres_area, conectivity=None)**: calcula abertura por área da imagem "f", pelo valor de limiar thres_area e conectividade "conectivity". Se conectivity for None, então é utilizado 4-conectividade (elemento estruturante cruz).
    * **inf_reconstruction(markers, f, bc=create_structure_element_cross())**: calcula inf-reconstrução dos marcadores "markers" da imagem "f" utilizando o elemento estruturante "bc".
 
 
