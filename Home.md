@@ -29,7 +29,7 @@ O Modulo binary_morphology possuí funções de morfologia matématica para imag
 * Funções úteis na criação de operadores morfologia
     * **sub_with_saturation(f1, f2)**: subtração de imagens binárias com saturação (mantém resultado entre 1 e 0).
     * **calculate_connected_components_area(f, conectivity=None)**: Calcula a área dos componentes conexos da imagem binária "f" utilizando a conexidade "conectivity". Quando a conectivity é None os componentes conexos são 4-conexos (conectivity = np.array([[0,1,0],[1,1,1],[0,1,0]])).
-    * **neighbourhood_lut(s, offset)**: Função que calcula os vizinhos de todos os pixels de uma imagem com shape "s" por meio do "offset" (deslocamento em relação ao pixel, por exemplo, para 4-conexos offset consiste do vetor: [(-1,0), (0,-1), (1,0), (0,1)] e retorna uma lista onde cada linha representa um pixel e cada coluna a coordenada de um vizinho  de do pixel representado pela linha.
+    * **neighbourhood_lut(s, offset)**: Função que calcula os vizinhos de todos os pixels de uma imagem com shape "s" por meio do "offset" (deslocamento em relação ao pixel, por exemplo, para 4-conexos offset consiste do vetor: [(-1,0), (0,-1), (1,0), (0,1)] e retorna uma lista onde cada linha representa um pixel e cada coluna a coordenada de um vizinho do pixel representado pela linha.
 
 * Operadores Morfologicos: Note que as imagens resultates possuí o mesmo shape da imagem de entrada de maior shape, fazendo um corte na imagem o preenchendo a imagem com valores Falses.
    * **dilation(f, b, iterations=1)**: dilata imagem binária "f" pelo elemento estruturante "b" por "iterations" vezes.
