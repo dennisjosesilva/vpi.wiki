@@ -19,7 +19,7 @@ O modulo io fornece funcionalidades de exibir e ler imagens.
 
 ## Modulo binary_morphology
 
-O Modulo binary_morphology possuí funções de morfologia matématica para imagens binárias, geramente os parâmetros que representam imagens (sempre binária) são chamados "f", e o elemento estruturante "b", o modulo binary_morphology consiste das seguites funções:
+O Modulo binary_morphology possuí funções de morfologia matématica para imagens binárias, geramente os parâmetros que representam imagens (sempre binária) são chamados "f", e o elemento estruturante "b", o modulo binary_morphology consiste das seguintes funções:
 
 * Criação de elementos estruturante:
     * **create_structure_element_disk(r=3)**: Função que cria um elemento estruturante em formato de disco com raio "r" (com uma    aproximação discreta do disco euclidiano).
