@@ -15,7 +15,7 @@ O modulo io fornece funcionalidades de exibir e ler imagens.
     * **display_image(ima. width=None, height=None)**: exibe imagem no ipython notebook
     * **display_binary_image(ima, width=None, height=None)**: exibe binária imagem no ipython notebook 
 * Armazenamento de imagem
-    * ** save_binary_image(filename, ima): Recebe um ndarray binário do numpy e salva um arquivo de imagem indicado por filename.
+    * **save_binary_image(filename, ima): Recebe um ndarray binário do numpy e salva um arquivo de imagem indicado por filename.
 
 ## Modulo binary_morphology
 
